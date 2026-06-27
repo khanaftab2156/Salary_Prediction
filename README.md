@@ -15,7 +15,7 @@ Python, Streamlit, Pandas, NumPy, Scikit-learn, Joblib, Pickle, Altair
 
 ### How to Run:
 1. Clone the repository:
-   `git clone https://github.com/your-username/salaryprediction.git`
+   `git clone https://github.com/khanaftab2156/salaryprediction.git`
 
 2. Install the required dependencies:
    `pip install -r requirements.txt`
